@@ -1,0 +1,13 @@
+# Dependências e build (o Vercel/Netlify fazem npm install e npm run build)
+node_modules
+dist
+
+# Pastas locais do Netlify e da Vercel
+.netlify
+.vercel
+
+# Segredos (tokens da Vercel, chaves): nunca no repositório
+.env*
+
+# Definições locais do Claude Code
+.claude/settings.local.json
